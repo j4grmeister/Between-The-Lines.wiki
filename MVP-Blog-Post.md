@@ -14,4 +14,4 @@ Matt started to learn Unity and helped out with some programming.
 Group met before deadline to finish MVP.
 
 What went well was being able to distribute the work to everyone and have everyone know what they're responsible for.
-What was difficult was trying to decide what we wanted in the MVP and decided what was necessary and what should come later.
+What was difficult was trying to decide what we wanted in the MVP and decided what was necessary and what should come later. Also, it was very difficult getting a playable game ready in the small time frame.
