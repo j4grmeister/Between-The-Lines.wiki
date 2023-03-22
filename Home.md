@@ -1,2 +1,2 @@
 Welcome to the Between-The-Lines wiki!
-First post is the MVP Blog Post.
+This week's post is the Playable Game V2.
