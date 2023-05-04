@@ -1,1 +1,5 @@
-Hello
+Chuck was able to finish the rest of the art that was needed for the game and continue to work on the music and sound design for the game. Matt worked on importing the clues that we needed in the Unity project and helped with some playtesting. Josh and Chuck were able to import the dialogues using the twine importer that Nick made to get those into the project. Nick worked on a lot of coding to get the game fully working and implemented all of the articles and added in some of the animations that Chuck had made.
+
+This week the whole team was able to come together and make a final push to get the game into a spot that we're happy with and should be fully playable from start to finish. There is still some polish that we want to work on for the final turn in, but most of what we wanted we were able to get into the game.
+
+What went well was everyone taking something that we knew was essential to the completion of the game and working at it until it was finished. It felt very nice seeing the finished product come together. What was difficult was making sure our game was fully complete and having to make sure that we had everything in the project that we needed to have in there. Some difficulties with communication between tasks that different people worked on that needed to be merged.
