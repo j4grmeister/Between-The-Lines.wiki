@@ -1,0 +1,5 @@
+This last week Chuck finished up some art assets, Nick put in the rest of the art assets as well as fixed any bugs we ran across, and Matt and Chuck did most of the play testing with some support from Nick and Josh as well.
+
+We were able to clean up the game and get mostly everything fixed this last week that we wanted to. We will probably continue to do some playtests and bug fixing after the semester ends to try and make this game as good as it can be.
+
+Overall, the game design process finished up well and we were able to come together to get everything we needed to get done within the deadline of the end of this semester. I think all of us were proud of what we were able to put out and were excited to put something out that we can call our own game. Nothing really gave us trouble this week besides wanting to due some more play testing with people outside our group but we're hoping to distribute it to some others over the summer.
