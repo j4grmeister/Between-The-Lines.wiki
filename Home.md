@@ -1,2 +1,2 @@
 Welcome to the Between-The-Lines wiki!
-This week's post is the Final Presentation.
+The final post is the Final Game Blog.
